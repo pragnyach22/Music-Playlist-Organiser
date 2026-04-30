@@ -223,19 +223,7 @@ http://localhost:3000
 
 ---
 
-## 10. Why This Project Matches the CCC Requirement
-
-This project matches the requirement because:
-
-- it is a GUI-based system
-- it applies topics taught in class
-- it clearly demonstrates Data Structures and Algorithms
-- it includes the report details inside the README file
-- it is practical and based on a real-world use case
-
----
-
-## 11. Conclusion
+## 10. Conclusion
 
 Rhythmix is more than just a music interface. It is a DSA-based application that combines practical user interaction with algorithmic problem solving. By using Max Heap, Dynamic Programming, Greedy Algorithm, Map, and Set, the project shows how classroom concepts can be applied in a realistic software system.
 
